@@ -29,7 +29,7 @@ Refer to the [log documentation](@server/diagnostics/logs.md) for instructions o
 
 ### Step 3: Generate a master key
 
-To encrypt the data, you must first generate a **master key** using the `es-cli` tool ([available to be downloaded in Cloudsmith](https://cloudsmith.io/~eventstore/repos/eventstore/packages/?q=es-cli)). This key is used to derive the data keys that will encrypt chunk files.
+To encrypt the data, you must first generate a **master key** using the `es-cli` tool (available to download for Linux [x64](https://packages.kurrent.io/es-cli/latest/v1.11.0/es-cli.linux-amd64.v1.11.0.tar.gz) / [arm64](https://packages.kurrent.io/es-cli/latest/v1.11.0/es-cli.linux-arm64.v1.11.0.tar.gz), macOS [x64](https://packages.kurrent.io/es-cli/latest/v1.11.0/es-cli.osx-amd64.v1.11.0.tar.gz) / [arm64](https://packages.kurrent.io/es-cli/latest/v1.11.0/es-cli.osx-arm64.v1.11.0.tar.gz), and [Windows x64](https://packages.kurrent.io/es-cli/latest/v1.11.0/es-cli.windows-amd64.v1.11.0.zip)). This key is used to derive the data keys that will encrypt chunk files.
 
 Run the following command to generate a master key:  
 
